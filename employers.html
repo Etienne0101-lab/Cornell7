@@ -50,7 +50,7 @@ footer{margin-top:28px}
 <header>
   <div class="kicker">Track A · Employer accountability</div>
   <h1>Ask for the policy, not the firing.</h1>
-  <p class="tagline">We are not asking any company to terminate anyone. We are asking each company to publish its workplace conduct policy and state whether any employee accused of sexual violence holds a position of trust over students, minors, or vulnerable adults. That is answerable, defensible, and hard to dismiss as a mob.</p>
+  <p class="tagline">This is a direct pipeline. You tell the company who the man is and what he is accused of — and you ask what the company is doing about it. The question is the policy: does the company have a workplace conduct policy for people accused of violent sexual misconduct, and how is it applied? That is answerable, and it is hard to dismiss.</p>
   <p class="small"><strong>The verified-fact firewall:</strong> every card below carries its verification status. &ldquo;Reported&rdquo; means the employment was reported on social media and has <em>not</em> been confirmed by mainstream reporting. Where a company has corrected the record, the correction is printed. No card here asserts an unverified fact.</p>
 </header>
 
@@ -111,23 +111,22 @@ footer{margin-top:28px}
   <strong>Escalation path — and the limits</strong>
   <ul>
     <li>HR &rarr; department head &rarr; board/trustees &rarr; investors/shareholders (for public companies) &rarr; state licensing or contracting authority where relevant. Follow up at day 14 and day 30; after day 30 with no response, the item flips to &ldquo;unanswered&rdquo; on the <a href="dashboard.html">Dashboard</a>.</li>
-    <li>Every page carries the allegation/denial language and the civil-case status. No defendant has been criminally charged or convicted.</li>
     <li>Never contact an individual employee, a private person, or a lookalike company. Use only published company contact channels.</li>
   </ul>
 </section>
 
 <footer>
   <div class="rule thin" aria-hidden="true"></div>
-  <p style="text-align:center;font-size:12px;color:#6d6055;margin:16px 0 8px">Cornell 7 &middot; build v1 &middot; Dec 4, 2026</p>
+  <p style="text-align:center;font-size:12px;color:#6d6055;margin:16px 0 8px">Cornell 7 &middot; build v2 &middot; Dec 4, 2026</p>
   <p style="text-align:center;font-size:12px;color:#6d6055;margin:0">Facts checked Dec 4, 2026. If you are a survivor and need help now: RAINN 1-800-656-4673.</p>
 </footer>
 </div>
 <script>
 (function(){
   "use strict";
-  var wf = "Subject: Cornell 7 — publish your workplace conduct policy\n\nDear Wells Fargo,\n\nI am writing as a member of the public about Diego Sarabia, a named defendant in the civil lawsuit Jane Doe v. Cornell University, alleging a sexual assault at Cornell in October 2024. Reporting in September 2026 indicated Mr. Sarabia is no longer employed at your Charlotte branch, where he had worked since 2022. Your company has not publicly confirmed the reason.\n\nI am not asking you to comment on the merits of the civil case. I am asking Wells Fargo to publish its workplace conduct policy and to state whether it has a policy requiring employees to disclose pending civil litigation involving allegations of violent sexual misconduct — and how that policy is applied.\n\nThank you.\n[Your name]\n[City, State]";
-  var da = "Subject: Cornell 7 — contractor vetting and conduct policy\n\nDear DataAnnotation Tech,\n\nI am writing about Matthew Ingalls, a named defendant in the civil lawsuit Jane Doe v. Cornell University, alleging a sexual assault at Cornell in October 2024. Your company has clarified that Mr. Ingalls was an independent contractor, never an employee, and that you blocked him from your platform in May 2024 — before the alleged assault. I am not disputing that correction.\n\nI am asking DataAnnotation to publish its vetting and conduct policy for contractors, and to state how that policy would apply to a contractor accused of violent sexual misconduct.\n\nThank you.\n[Your name]\n[City, State]";
-  var gf = "Subject: Cornell 7 — publish your workplace conduct policy and board oversight process\n\nDear Glenfarne Group,\n\nI am writing about Scott Norris, a named defendant in the civil lawsuit Jane Doe v. Cornell University, alleging a sexual assault at Cornell in October 2024. Social media reports identify Mr. Norris as an employee of Glenfarne Group; that employment has not been confirmed by mainstream reporting, and I am not asserting it as fact.\n\nI am asking Glenfarne Group to publish its workplace conduct policy, to state whether any employee accused of sexual violence holds a position of trust over students, minors, or vulnerable adults, and to describe the board's oversight process for reputational and operational risk in such cases.\n\nThank you.\n[Your name]\n[City, State]";
+  var wf = "Subject: Diego Sarabia — named defendant in Jane Doe v. Cornell — what is Wells Fargo doing?\n\nDear Wells Fargo,\n\nDiego Sarabia is a named defendant in the civil lawsuit Jane Doe v. Cornell University, alleging that he and six other Chi Phi members sexually assaulted a 20-year-old student at Cornell in October 2024. Reporting in September 2026 indicated Mr. Sarabia is no longer employed at your Charlotte branch, where he had worked since 2022. Your company has not publicly confirmed the reason.\n\nI am writing to ask what Wells Fargo is doing about it. Does the company have a workplace conduct policy for employees accused of violent sexual misconduct, and how is that policy applied? Please publish the policy and state how it was applied here.\n\nThank you.\n[Your name]\n[City, State]";
+  var da = "Subject: Matthew Ingalls — named defendant in Jane Doe v. Cornell — your contractor policy\n\nDear DataAnnotation Tech,\n\nMatthew Ingalls is a named defendant in the civil lawsuit Jane Doe v. Cornell University, alleging that he and six other Chi Phi members sexually assaulted a 20-year-old student at Cornell in October 2024. Your company has stated that Mr. Ingalls was an independent contractor, never an employee, and that you blocked him from your platform in May 2024 — before the alleged assault. I am not disputing that.\n\nI am asking what DataAnnotation is doing about it. What is your vetting and conduct policy for contractors, and how would it apply to a contractor accused of violent sexual misconduct? Please publish the policy.\n\nThank you.\n[Your name]\n[City, State]";
+  var gf = "Subject: Scott Norris — named defendant in Jane Doe v. Cornell — what is Glenfarne doing?\n\nDear Glenfarne Group,\n\nScott Norris is a named defendant in the civil lawsuit Jane Doe v. Cornell University, alleging that he and six other Chi Phi members sexually assaulted a 20-year-old student at Cornell in October 2024. Social media reports identify Mr. Norris as an employee of Glenfarne Group; that employment has not been confirmed by mainstream reporting, and I am not asserting it as fact.\n\nI am asking what Glenfarne is doing about it. Does the company have a workplace conduct policy for employees accused of violent sexual misconduct? Does any employee accused of sexual violence hold a position of trust over students, minors, or vulnerable adults? And what is the board's oversight process for reputational and operational risk in such cases? Please publish the policy and answer.\n\nThank you.\n[Your name]\n[City, State]";
   function set(id, text){ var el = document.getElementById(id); if (el) el.value = text; }
   set("wfText", wf); set("daText", da); set("gfText", gf);
   function copyText(text, btn){
@@ -150,7 +149,7 @@ footer{margin-top:28px}
   });
   var gfSend = document.getElementById("gfSend");
   if (gfSend) gfSend.addEventListener("click", function(){
-    window.location.href = "mailto:info@glenfarnegroup.com?subject=" + encodeURIComponent("Cornell 7 — publish your workplace conduct policy and board oversight process") + "&body=" + encodeURIComponent(gf.replace(/^Subject:.*\n\n/, ""));
+    window.location.href = "mailto:info@glenfarnegroup.com?subject=" + encodeURIComponent("Scott Norris — named defendant in Jane Doe v. Cornell — what is Glenfarne doing?") + "&body=" + encodeURIComponent(gf.replace(/^Subject:.*\n\n/, ""));
   });
 })();
 </script>

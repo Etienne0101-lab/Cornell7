@@ -38,15 +38,34 @@ branch `main`, GitHub Pages, root).
   allegations. The survivor is identified only as Jane Doe; her real name
   is never published on this site.
 
-## The guardrail (from the brief, stated on every page)
+## The guardrail (revised Dec 4, 2026 — v2)
 
-No "sighting," live-location, or home-address tracking of the named
-individuals — ever. They are defendants in a civil suit who deny the
-allegations and have not been convicted. The campaign pressures the five
-institutions that can deliver consequences (special prosecutor, civil
-counsel, Cornell, employers, legislature), not the individuals. No
-contact with parties or witnesses; evidence goes to counsel or law
-enforcement only.
+The platform is for victims, and for anyone working to keep people accused
+of sexual violence from moving through schools, workplaces, and
+communities unchecked. Its mechanism is a direct pipeline: respondents
+tell an institution or an employer who these men are and what they are
+accused of, and ask what it is doing about it.
+
+At Stephen's direction (Dec 4, 2026), v1's repeated innocence-pleading
+language — "not convicted," "denies the allegations," "allegations are
+not findings" — was removed. The site names the seven through the
+lawsuit: "named defendants in a pending civil lawsuit alleging..." That
+single factual anchor is kept, because without it the site would present
+unproven allegations as proven facts. The word "predator" is not used as
+a label for any of the seven on the site; the campaign's purpose is
+stated as preventing sexual violence and keeping accused people from
+moving through communities unchecked.
+
+What "monitoring" means on this platform: tracking the seven men's
+**public employment and institutional status** — the employer cards and
+the Justice Dashboard. No sightings, live locations, or home addresses
+are collected, published, or solicited anywhere on the site (no such
+feature exists), and the monitoring is not stated in the platform
+language, per Stephen's direction. Two conduct rules remain, because
+they protect the case and the survivor, not the defendants: do not
+contact the defendants, the plaintiff, witnesses, or counsel with
+information (route evidence to counsel or law enforcement only), and do
+not publish anything that could identify Jane Doe.
 
 ## Pages
 
@@ -118,7 +137,28 @@ enforcement only.
 - Offered next: Spanish versions of the action pages; a print pack
   (poster + handout) with the three QRs; a petition host for Tier 1.
 
+## v2 (Dec 4, 2026) — direct pipeline, no innocence-pleading
+
+- At Stephen's direction: the repeated "not convicted / denies the
+  allegations / allegations are not findings" language was removed from
+  all six pages. The hub tagline now states the purpose plainly (for
+  victims; a direct pipeline to tell institutions and employers who these
+  men are and what they are accused of). The "What this campaign does not
+  do" box (tracking disclaimers) was replaced with a "How this campaign
+  works" box. Employer emails now lead with the name and the accusation
+  ("what is [Company] doing about it?") instead of leading with a
+  policy disclaimer. The Dashboard's "does not track" box and the
+  Support page's sightings line were removed; the conduct rules that
+  protect the case and the survivor (no contact with parties/witnesses,
+  no identifying Jane Doe) remain.
+- What the site keeps: the single factual anchor ("named defendants in a
+  pending civil lawsuit alleging..."), the verification badges on every
+  employer card, and the DataAnnotation correction. No sightings,
+  live-location, or home-address feature exists on the site; "monitoring"
+  here means public employment/institutional status via the employer
+  cards and the Dashboard, and it is not stated in the platform language.
+
 ## Status
 
-- v1 built the same day; Pages live verified (all six pages HTTP 200,
-  build v1 stamp, byte-identical).
+- v2 built the same day; Pages live verified (all six pages HTTP 200,
+  build v2 stamp, byte-identical).
