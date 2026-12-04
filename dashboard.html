@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Justice Dashboard — Cornell 7</title>
+<style>
+:root{--bg:#f7f2e9;--paper:#fffdf7;--ink:#2b2320;--accent:#b31b1b;--accent-d:#8c1414;--line:#d9cfbe;--muted:#6d6055;--radius:14px;--shadow:0 1px 2px rgba(0,0,0,.12),0 8px 24px rgba(0,0,0,.10)}
+*{box-sizing:border-box}img{max-width:100%;height:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 120px}
+a{color:var(--accent)}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.15;margin:0}
+h1{font-size:2.1rem}h2{font-size:1.4rem;margin-bottom:10px}h3{font-size:1.15rem;margin-bottom:6px}
+p{margin:0 0 12px}.small{font-size:.9rem;color:var(--muted)}
+.rule{height:8px;background:var(--accent);border-radius:4px;margin:18px 0 12px}
+.rule.thin{height:4px;margin:24px 0 0}
+.nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.92rem;font-weight:700;margin:10px 0 4px}
+.nav a{color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
+.nav a[aria-current]{color:var(--accent);border-bottom-color:var(--accent)}
+.kicker{font-size:.85rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.tagline{font-family:Georgia,serif;font-size:1.2rem;margin:6px 0 4px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:18px 0;box-shadow:var(--shadow)}
+.btn{display:inline-block;border:0;border-radius:999px;padding:13px 22px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;text-align:center}
+.btn-dark{background:var(--accent);color:#fff}.btn-light{background:var(--paper);color:var(--ink);border:2px solid var(--ink)}
+.btn-block{display:block;width:100%;margin-top:12px}.btn:active{transform:translateY(1px)}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:800;letter-spacing:.03em;white-space:nowrap}
+.badge.answered{background:#1e6b34;color:#fff}.badge.partial{background:#8a6d00;color:#fff}.badge.awaiting{background:#6d6055;color:#fff}.badge.unanswered{background:#b31b1b;color:#fff}
+.honest{background:#efe7d8;border:1px dashed var(--muted);border-radius:12px;padding:14px 16px;font-size:.95rem}
+.honest ul{margin:6px 0 0;padding-left:20px}.honest li{margin-bottom:5px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.metric{font-family:Georgia,serif;font-size:1.6rem;font-weight:700;line-height:1.2}
+footer{margin-top:28px}
+@media (prefers-color-scheme:dark){:root{--bg:#e8e0d2;--paper:#fbf7ee}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="rule" aria-hidden="true"></div>
+<nav class="nav" aria-label="Sections">
+  <a href="index.html">Home</a>
+  <a href="act.html">Act</a>
+  <a href="employers.html">Employers</a>
+  <a href="dashboard.html" aria-current="page">Dashboard</a>
+  <a href="reform.html">Reform</a>
+  <a href="support.html">Support</a>
+</nav>
+<header>
+  <div class="kicker">The Justice Dashboard</div>
+  <h1>Who has answered — and who has not.</h1>
+  <p class="tagline">A public, dated scoreboard of institutional non-answers. Not of the individuals — of the institutions. Every row is a question asked, a date sent, and a response received or not received.</p>
+  <p class="metric" id="metric">Loading the scoreboard…</p>
+  <p class="small">Days outstanding are counted from the date the question was sent to today. Follow-ups go out at day 14 and day 30; after day 30 with no response, the item flips to &ldquo;unanswered&rdquo; and becomes a press-ready artifact. The campaign logs only responses it can verify — a reply to one person is not a public answer unless the institution publishes it.</p>
+</header>
+
+<section class="card" style="padding:8px 14px;overflow-x:auto">
+  <table aria-label="Justice Dashboard — institutions, questions, dates, responses">
+    <thead><tr><th>Institution</th><th>Question asked</th><th>Date sent</th><th>Response</th><th>Days out</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+</section>
+
+<section class="card" aria-labelledby="how-h">
+  <h2 id="how-h">How this scoreboard works</h2>
+  <p><strong>Day 0:</strong> the question is sent to the institution&rsquo;s published public contact, and logged here with its date.</p>
+  <p><strong>Day 14:</strong> the campaign sends a follow-up. <strong>Day 30:</strong> a second follow-up. After day 30 with no response, the item flips to &ldquo;unanswered&rdquo; and is packaged for the press with the full dated record.</p>
+  <p><strong>What counts as an answer:</strong> a public statement or a written reply that addresses the question — not a holding message, not a &ldquo;we take this seriously&rdquo; with no content. Partial answers are marked partial, with the missing part named.</p>
+  <p><strong>Report a response:</strong> if an institution answers you, <a href="https://github.com/Etienne0101-lab/Cornell7/issues" target="_blank" rel="noopener">report it on the campaign&rsquo;s public issue tracker</a> with the date, the institution, and the text of the reply (or a link to the published statement). The campaign verifies it and updates this page. This page cannot count how many people sent an email — it counts only what institutions have answered.</p>
+  <p class="small">The &ldquo;date sent&rdquo; for the campaign&rsquo;s own letters is December 4, 2026, the day this campaign launched. Two rows predate it: the special prosecutor&rsquo;s appointment (October 1, 2026) and DataAnnotation&rsquo;s public clarification (September 29, 2026) — both are public-record events, not campaign letters, and are marked as such.</p>
+</section>
+
+<section class="honest" aria-label="What the dashboard does not track">
+  <strong>What the dashboard does not track</strong>
+  <ul>
+    <li>It tracks institutions, not people. No defendant, no witness, no private individual appears on this scoreboard.</li>
+    <li>It does not publish counts of emails sent. A number like &ldquo;4,212 inquiries&rdquo; would be invented unless the campaign can actually count them — it cannot, and this page will not invent it.</li>
+    <li>It does not publish private correspondence. A response is logged when it is a public statement or when the recipient consents to share it.</li>
+  </ul>
+</section>
+
+<footer>
+  <div class="rule thin" aria-hidden="true"></div>
+  <p style="text-align:center;font-size:12px;color:#6d6055;margin:16px 0 8px">Cornell 7 &middot; build v1 &middot; Dec 4, 2026</p>
+  <p style="text-align:center;font-size:12px;color:#6d6055;margin:0">Facts checked Dec 4, 2026. If you are a survivor and need help now: RAINN 1-800-656-4673.</p>
+</footer>
+</div>
+<script>
+(function(){
+  "use strict";
+  var items = [
+    { inst: "NY Attorney General — Special Prosecutor (Letitia James)", q: "Has the matter been presented to a grand jury? What is the office's timeline?", sent: "2026-10-01", status: "partial", note: "Investigation confirmed open (AG statement, Oct 1, 2026); outside lawyers being named (Oct 6). Grand-jury timing not stated." },
+    { inst: "Tompkins County District Attorney (Matthew Van Houten)", q: "Was the 2024 evidence preserved and transferred in full to the special prosecutor?", sent: "2026-12-04", status: "awaiting", note: "Campaign letter sent Dec 4, 2026. The DA reopened the investigation Sept 28, 2026 and was removed from the case Oct 1–2, 2026." },
+    { inst: "Cornell — Office of Civil Rights / Title IX", q: "Publish the status of the investigation; disclose interim safety measures.", sent: "2026-12-04", status: "awaiting", note: "Campaign letter sent Dec 4, 2026 (titleix@cornell.edu, civilrights@cornell.edu)." },
+    { inst: "Cornell — Board of Trustees", q: "Confirm that no accused person holds a position of trust over students.", sent: "2026-12-04", status: "awaiting", note: "Campaign letter sent Dec 4, 2026 (trustees@cornell.edu)." },
+    { inst: "Cornell — Independent review (Sally Yates)", q: "Publish the independent review of how the university prevents and responds to sexual assault when it is complete.", sent: "2026-12-04", status: "awaiting", note: "Review announced Oct 2026; no completion date published." },
+    { inst: "Wells Fargo", q: "Confirm the reason for the employment decision; publish the workplace conduct policy.", sent: "2026-12-04", status: "awaiting", note: "Employment decision reported Sept 29, 2026; reason not publicly confirmed." },
+    { inst: "DataAnnotation Tech", q: "Publish the contractor vetting and conduct policy.", sent: "2026-12-04", status: "partial", note: "Company clarified the May 2024 block publicly (Sept 29, 2026). The policy question remains open." },
+    { inst: "Vdrio", q: "Publish the workplace conduct policy.", sent: "2026-12-04", status: "awaiting", note: "No verified public contact channel; employment unverified. Card held as a record, not an action." },
+    { inst: "Glenfarne Group, LLC", q: "Publish the workplace conduct policy; describe the board's oversight process.", sent: "2026-12-04", status: "awaiting", note: "Campaign letter sent Dec 4, 2026 (info@glenfarnegroup.com)." },
+    { inst: "NY AG — Civil Rights Bureau", q: "Title IX enforcement funding and campus-safety reporting transparency: what is the Bureau doing?", sent: "2026-12-04", status: "awaiting", note: "Campaign letter sent Dec 4, 2026 (civil.rights@ag.ny.gov, (212) 416-8250)." }
+  ];
+  function daysOut(sent){
+    var s = new Date(sent + "T12:00:00");
+    var now = new Date();
+    var d = Math.floor((now - s) / 86400000);
+    return d < 0 ? 0 : d;
+  }
+  function statusOf(it, days){
+    if (it.status === "partial") return { label: "Partial", cls: "partial" };
+    if (days > 30) return { label: "Unanswered", cls: "unanswered" };
+    return { label: "Awaiting", cls: "awaiting" };
+  }
+  var tbody = document.getElementById("rows");
+  var answered = 0, partial = 0, unanswered = 0;
+  items.forEach(function(it){
+    var days = daysOut(it.sent);
+    var st = statusOf(it, days);
+    if (it.status === "partial") partial++;
+    if (st.label === "Unanswered") unanswered++;
+    var tr = document.createElement("tr");
+    function td(html){ var c = document.createElement("td"); c.innerHTML = html; return c; }
+    tr.appendChild(td("<strong>" + it.inst + "</strong>"));
+    tr.appendChild(td(it.q));
+    var d = new Date(it.sent + "T12:00:00");
+    tr.appendChild(td(d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })));
+    tr.appendChild(td('<span class="badge ' + st.cls + '">' + st.label + "</span><br>" + it.note));
+    tr.appendChild(td("<strong>" + days + "</strong>"));
+    tbody.appendChild(tr);
+  });
+  var total = items.length;
+  document.getElementById("metric").textContent =
+    total + " institutions asked · " + partial + " partial answers · " + unanswered + " unanswered past 30 days · " + (total - partial - unanswered) + " still within the 30-day window.";
+})();
+</script>
+</body>
+</html>

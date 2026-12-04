@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Act — Cornell 7</title>
+<style>
+:root{--bg:#f7f2e9;--paper:#fffdf7;--ink:#2b2320;--accent:#b31b1b;--accent-d:#8c1414;--line:#d9cfbe;--muted:#6d6055;--radius:14px;--shadow:0 1px 2px rgba(0,0,0,.12),0 8px 24px rgba(0,0,0,.10)}
+*{box-sizing:border-box}img{max-width:100%;height:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 120px}
+a{color:var(--accent)}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.15;margin:0}
+h1{font-size:2.1rem}h2{font-size:1.5rem;margin-bottom:10px}h3{font-size:1.15rem;margin-bottom:6px}
+p{margin:0 0 12px}.small{font-size:.9rem;color:var(--muted)}
+.rule{height:8px;background:var(--accent);border-radius:4px;margin:18px 0 12px}
+.rule.thin{height:4px;margin:24px 0 0}
+.nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.92rem;font-weight:700;margin:10px 0 4px}
+.nav a{color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
+.nav a[aria-current]{color:var(--accent);border-bottom-color:var(--accent)}
+.kicker{font-size:.85rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.tagline{font-family:Georgia,serif;font-size:1.2rem;margin:6px 0 4px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:18px 0;box-shadow:var(--shadow)}
+.stepnum{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:900;font-size:16px;font-family:Georgia,serif;vertical-align:-6px;margin-right:8px}
+.btn{display:inline-block;border:0;border-radius:999px;padding:13px 22px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;text-align:center}
+.btn-dark{background:var(--accent);color:#fff}.btn-light{background:var(--paper);color:var(--ink);border:2px solid var(--ink)}
+.btn-block{display:block;width:100%;margin-top:12px}.btn:active{transform:translateY(1px)}
+.btn.done-on{background:var(--ink);color:#fff}
+.honest{background:#efe7d8;border:1px dashed var(--muted);border-radius:12px;padding:14px 16px;font-size:.95rem}
+.honest ul{margin:6px 0 0;padding-left:20px}.honest li{margin-bottom:5px}
+label{display:block;font-weight:700;font-size:.92rem;margin:12px 0 4px}
+textarea{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit;background:#fff;color:#111;min-height:200px;resize:vertical;line-height:1.5}
+footer{margin-top:28px}
+@media (prefers-color-scheme:dark){:root{--bg:#e8e0d2;--paper:#fbf7ee}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="rule" aria-hidden="true"></div>
+<nav class="nav" aria-label="Sections">
+  <a href="index.html">Home</a>
+  <a href="act.html" aria-current="page">Act</a>
+  <a href="employers.html">Employers</a>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="reform.html">Reform</a>
+  <a href="support.html">Support</a>
+</nav>
+<header>
+  <div class="kicker">The escalation ladder</div>
+  <h1>One scan. Four steps. Fifteen seconds to start.</h1>
+  <p class="tagline">Nobody is asked for ten minutes before they&rsquo;ve given fifteen seconds. Finish a step and the next one appears. The QR never demands more than the first call.</p>
+  <p id="progress" class="small"><strong>Your ladder:</strong> 0 of 4 steps done.</p>
+</header>
+
+<!-- TIER 0 -->
+<section class="card" aria-labelledby="t0-h">
+  <h2 id="t0-h"><span class="stepnum" aria-hidden="true">0</span>Call — 15 seconds</h2>
+  <p><strong>Attorney General&rsquo;s office — special prosecutor.</strong> Since October 1, 2026, the criminal case sits with Attorney General Letitia James, appointed by executive order after Governor Hochul removed the Tompkins County DA. The AG&rsquo;s published public line:</p>
+  <p style="font-size:1.3rem;font-weight:800;margin:6px 0"><a href="tel:+18007717755">1-800-771-7755</a></p>
+  <p><em>&ldquo;Hello, I&rsquo;m a New York resident. I&rsquo;m calling about the special prosecutor&rsquo;s investigation into the alleged October 2024 assault at Cornell&rsquo;s Chi Phi house. Has the matter been presented to a grand jury, and what is the office&rsquo;s timeline? Thank you.&rdquo;</em></p>
+  <p class="small">Second call, same 15 seconds — Tompkins County DA&rsquo;s office, <a href="tel:+16072745461">(607) 274-5461</a>: <em>&ldquo;Was the evidence from the 2024 investigation preserved and transferred in full to the special prosecutor?&rdquo;</em> No name or address is needed for either call.</p>
+  <button class="btn btn-light btn-block" type="button" data-done="t0">I made the call</button>
+</section>
+
+<!-- TIER 1 -->
+<section class="card" aria-labelledby="t1-h">
+  <h2 id="t1-h"><span class="stepnum" aria-hidden="true">1</span>Email Cornell — 2 minutes</h2>
+  <p>One email to four published Cornell addresses — the Office of Civil Rights, the Title IX office, the Board of Trustees, and the Dean of Students. It asks three answerable questions. Your mail app opens with everything filled in; you press Send. The page never sends anything itself.</p>
+  <label for="cornellEmail">Your email to Cornell</label>
+  <textarea id="cornellEmail" readonly></textarea>
+  <button class="btn btn-dark btn-block" type="button" id="cornellSend">Open in my mail app</button>
+  <button class="btn btn-light btn-block" type="button" id="cornellCopy">Copy the email</button>
+  <p class="small" style="margin-top:10px">Recipients: titleix@cornell.edu, civilrights@cornell.edu, trustees@cornell.edu, dean_of_students@cornell.edu. Subject: &ldquo;Cornell 7 — publish the investigation status and interim safety measures.&rdquo; There is no central petition yet; the email <em>is</em> the action. When a petition host is chosen, it will be linked here.</p>
+  <button class="btn btn-light btn-block" type="button" data-done="t1">I sent the email</button>
+</section>
+
+<!-- TIER 2 -->
+<section class="card" aria-labelledby="t2-h">
+  <h2 id="t2-h"><span class="stepnum" aria-hidden="true">2</span>Tip the press — 5 minutes</h2>
+  <p>Institutions answer when the question is public. Copy this tip — verified facts and sourcing only — and paste it into the tip form of a local or national outlet (Cornell Daily Sun, Ithaca Journal, WAMC, AP, New York Times, and others all run tip lines).</p>
+  <label for="tipText">Media tip — copy and paste</label>
+  <textarea id="tipText" readonly></textarea>
+  <button class="btn btn-dark btn-block" type="button" id="tipCopy">Copy the tip</button>
+  <p class="small" style="margin-top:10px">Also in this tier: <a href="employers.html"><strong>the employer letter</strong></a> — a policy-disclosure email to Wells Fargo, DataAnnotation, Vdrio, or Glenfarne Group. Each company page carries its verification status and the exact ask.</p>
+  <button class="btn btn-light btn-block" type="button" data-done="t2">I sent a tip or an employer letter</button>
+</section>
+
+<!-- TIER 3 -->
+<section class="card" aria-labelledby="t3-h">
+  <h2 id="t3-h"><span class="stepnum" aria-hidden="true">3</span>Stay on it — recurring</h2>
+  <p>Pressure that stops after one day is a news cycle. Pressure that returns every 30 days is a record. Add a 30-day check-in to your calendar: on that day, re-check the <a href="dashboard.html">Justice Dashboard</a> and, if the question is still unanswered, send the follow-up email (the same Tier 1 text, with &ldquo;Follow-up — day 30&rdquo; in the subject).</p>
+  <a class="btn btn-dark btn-block" id="calLink" href="#" target="_blank" rel="noopener">Add a 30-day check-in to my calendar</a>
+  <p class="small" style="margin-top:10px">Court dates: no hearing dates have been published for the civil case yet. When the court calendar is set, dates will be posted on the <a href="support.html">Support page</a> and the <a href="dashboard.html">Dashboard</a>. This page cannot send you reminders — the calendar event is yours, on your device.</p>
+  <button class="btn btn-light btn-block" type="button" data-done="t3">I added the check-in</button>
+</section>
+
+<section class="honest" aria-label="Guardrails">
+  <strong>Do not cross these lines</strong>
+  <ul>
+    <li>Do not contact the defendants, the plaintiff, witnesses, or counsel with information. Route evidence to counsel or law enforcement only.</li>
+    <li>Do not publish or share sightings, live locations, or home addresses of any person named in the suit. Anyone doing so in this campaign&rsquo;s name is not speaking for it.</li>
+    <li>Keep it to the questions on this page. Threats and abuse get the message ignored — and hand the other side a story.</li>
+  </ul>
+</section>
+
+<footer>
+  <div class="rule thin" aria-hidden="true"></div>
+  <p style="text-align:center;font-size:12px;color:#6d6055;margin:16px 0 8px">Cornell 7 &middot; build v1 &middot; Dec 4, 2026</p>
+  <p style="text-align:center;font-size:12px;color:#6d6055;margin:0">Facts checked Dec 4, 2026. If you are a survivor and need help now: RAINN 1-800-656-4673.</p>
+</footer>
+</div>
+<script>
+(function(){
+  "use strict";
+  function $(id){ return document.getElementById(id); }
+  function copyText(text, btn){
+    function done(){ if(btn){ var o=btn.textContent; btn.textContent="Copied ✓"; setTimeout(function(){ btn.textContent=o; }, 1600); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta=document.createElement("textarea"); ta.value=text; ta.style.position="fixed"; ta.style.opacity="0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); } catch(e) {}
+      document.body.removeChild(ta); done();
+    }
+  }
+  var emailBody = "Dear Cornell Office of Civil Rights, Title IX Office, and Board of Trustees,\n\nI am writing about the alleged October 2024 sexual assault at the Chi Phi house, and the civil lawsuit filed in September 2026 by Jane Doe.\n\nI ask Cornell to answer three questions publicly:\n1. What is the current status of the university's investigation and any disciplinary process arising from the alleged October 2024 assault?\n2. What interim safety measures are in place for students now?\n3. Can Cornell confirm that no person named as a defendant in the civil lawsuit holds a position of trust over students — as an employee, teaching assistant, resident advisor, or in any supervisory role?\n\nI am not asking Cornell to comment on the merits of the civil case, which is before the courts. I am asking for the transparency the university owes its students and the public.\n\nThank you.\n[Your name]\n[City, State]";
+  var emailSubject = "Cornell 7 — publish the investigation status and interim safety measures";
+  var emailTo = "titleix@cornell.edu,civilrights@cornell.edu,trustees@cornell.edu,dean_of_students@cornell.edu";
+  $("cornellEmail").value = "To: " + emailTo + "\nSubject: " + emailSubject + "\n\n" + emailBody;
+  $("cornellSend").addEventListener("click", function(){
+    var href = "mailto:" + emailTo + "?subject=" + encodeURIComponent(emailSubject) + "&body=" + encodeURIComponent(emailBody);
+    window.location.href = href;
+  });
+  $("cornellCopy").addEventListener("click", function(){
+    copyText("To: " + emailTo + "\nSubject: " + emailSubject + "\n\n" + emailBody, this);
+  });
+  var tip = "TIP — Cornell 7: On Oct 1, 2026, Gov. Hochul removed the Tompkins County DA from the alleged Oct 2024 Chi Phi gang-rape case and appointed AG Letitia James as special prosecutor, with authority to present to a grand jury. The civil suit (Jane Doe v. Cornell, filed Sept 2026, NY County Supreme Court) alleges seven Chi Phi members sexually assaulted a 20-year-old student. Cornell's Title IX panel found assault by two of the seven; two were expelled. Wells Fargo has not publicly confirmed why Diego Sarabia is no longer employed there. The Justice Dashboard tracking institutional responses: https://etienne0101-lab.github.io/Cornell7/dashboard.html — Sources: Cornell Daily Sun, ag.ny.gov, NY Post (Sept 29, 2026).";
+  $("tipText").value = tip;
+  $("tipCopy").addEventListener("click", function(){ copyText(tip, this); });
+  // 30-day check-in, computed from today
+  var d = new Date(); d.setDate(d.getDate() + 30);
+  function ymd(dt){ return dt.getFullYear() + String(dt.getMonth()+1).padStart(2,"0") + String(dt.getDate()).padStart(2,"0"); }
+  var d2 = new Date(d); d2.setDate(d2.getDate() + 1);
+  var cal = "https://calendar.google.com/calendar/render?action=TEMPLATE"
+    + "&text=" + encodeURIComponent("Cornell 7 — 30-day check-in")
+    + "&dates=" + ymd(d) + "/" + ymd(d2)
+    + "&details=" + encodeURIComponent("Re-check the Justice Dashboard (https://etienne0101-lab.github.io/Cornell7/dashboard.html). If your question is still unanswered, send the follow-up email to Cornell — same text as Tier 1, with 'Follow-up — day 30' in the subject.")
+    + "&ctz=America%2FNew_York";
+  var calLink = $("calLink");
+  calLink.href = cal;
+  calLink.textContent = "Add a 30-day check-in to my calendar (" + d.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) + ")";
+  // Tier completion, saved on device
+  var KEY = "cornell7-tiers-v1";
+  function read(){ try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e) { return {}; } }
+  function write(s){ try { localStorage.setItem(KEY, JSON.stringify(s)); } catch(e) {} }
+  var done = read();
+  function refresh(){
+    var n = 0;
+    document.querySelectorAll("[data-done]").forEach(function(b){
+      var on = !!done[b.getAttribute("data-done")];
+      b.classList.toggle("done-on", on);
+      b.textContent = on ? "Done ✓ — tap to undo" : b.getAttribute("data-label") || (b.setAttribute("data-label", b.textContent), b.textContent);
+      if (on) n++;
+    });
+    $("progress").innerHTML = "<strong>Your ladder:</strong> " + n + " of 4 steps done." + (n === 4 ? " All four — thank you. Come back in 30 days." : "");
+  }
+  document.querySelectorAll("[data-done]").forEach(function(b){
+    b.setAttribute("data-label", b.textContent);
+    b.addEventListener("click", function(){
+      var k = b.getAttribute("data-done");
+      if (done[k]) { delete done[k]; } else { done[k] = true; }
+      write(done); refresh();
+    });
+  });
+  refresh();
+})();
+</script>
+</body>
+</html>

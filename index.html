@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Cornell 7 — Justice Has Five Doors</title>
+<style>
+:root{--bg:#f7f2e9;--paper:#fffdf7;--ink:#2b2320;--accent:#b31b1b;--accent-d:#8c1414;--line:#d9cfbe;--muted:#6d6055;--radius:14px;--shadow:0 1px 2px rgba(0,0,0,.12),0 8px 24px rgba(0,0,0,.10)}
+*{box-sizing:border-box}img{max-width:100%;height:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 120px}
+a{color:var(--accent)}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.15;margin:0}
+h1{font-size:2.3rem}h2{font-size:1.5rem;margin-bottom:10px}h3{font-size:1.15rem;margin-bottom:6px}
+p{margin:0 0 12px}.small{font-size:.9rem;color:var(--muted)}
+.rule{height:8px;background:var(--accent);border-radius:4px;margin:18px 0 12px}
+.rule.thin{height:4px;margin:24px 0 0}
+.nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.92rem;font-weight:700;margin:10px 0 4px}
+.nav a{color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
+.nav a[aria-current]{color:var(--accent);border-bottom-color:var(--accent)}
+.kicker{font-size:.85rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.tagline{font-family:Georgia,serif;font-size:1.2rem;margin:6px 0 4px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:18px 0;box-shadow:var(--shadow)}
+.stepnum{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:900;font-size:16px;font-family:Georgia,serif;vertical-align:-6px;margin-right:8px}
+.btn{display:inline-block;border:0;border-radius:999px;padding:13px 22px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;text-align:center}
+.btn-dark{background:var(--accent);color:#fff}.btn-light{background:var(--paper);color:var(--ink);border:2px solid var(--ink)}
+.btn-block{display:block;width:100%;margin-top:12px}.btn:active{transform:translateY(1px)}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:800;letter-spacing:.03em}
+.badge.verified{background:#1e6b34;color:#fff}.badge.reported{background:#8a6d00;color:#fff}.badge.statement{background:#1d4e89;color:#fff}.badge.awaiting{background:#6d6055;color:#fff}
+.honest{background:#efe7d8;border:1px dashed var(--muted);border-radius:12px;padding:14px 16px;font-size:.95rem}
+.honest ul{margin:6px 0 0;padding-left:20px}.honest li{margin-bottom:5px}
+.timeline{margin:0;padding-left:18px}.timeline li{margin-bottom:8px}
+.qr-hero{text-align:center}
+.qr-hero img{width:min(280px,72vw);height:auto;display:block;margin:0 auto;border:3px solid var(--accent)}
+.doors{display:grid;gap:12px;margin-top:12px}
+@media(min-width:560px){.doors{grid-template-columns:1fr 1fr}}
+.door{border:1.5px solid var(--line);border-radius:12px;padding:16px;background:#fff;text-decoration:none;color:var(--ink);display:block}
+.door b{display:block;font-family:Georgia,serif;font-size:1.1rem;color:var(--accent);margin-bottom:4px}
+.door p{margin:0;font-size:.95rem}
+footer{margin-top:28px}
+@media (prefers-color-scheme:dark){:root{--bg:#e8e0d2;--paper:#fbf7ee}}
+@media print{.nav,.qr-actions{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="rule" aria-hidden="true"></div>
+<nav class="nav" aria-label="Sections">
+  <a href="index.html" aria-current="page">Home</a>
+  <a href="act.html">Act</a>
+  <a href="employers.html">Employers</a>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="reform.html">Reform</a>
+  <a href="support.html">Support</a>
+</nav>
+<header>
+  <div class="kicker">Cornell 7 · Ithaca, New York</div>
+  <h1>Justice has five doors.</h1>
+  <p class="tagline">A former Cornell student says seven Chi Phi members sexually assaulted her in October 2024. She sued in September 2026. The criminal case is now with a special prosecutor. This campaign asks five institutions to answer — and it does not track, harass, or target any person.</p>
+</header>
+
+<!-- HERO: scan to act -->
+<section class="card qr-hero" aria-labelledby="hero-h">
+  <h2 id="hero-h">Scan to act in 15 seconds</h2>
+  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAeoAAAHqAQAAAADjFjCXAAAEEklEQVR4nO2dS46jShBFTzRINQSpF+ClpHfQSyr1knoHsJRaQEswLAkUPcgPiYeAXpWf7x0gle2jtKXQzYwPlDknNP44Q4Nw4cKFCxcuXLjwa3FLarF7fH01YDWzfjWzHuw+m8WLmVn63Hf48sKfFQ/u7j4BsJrd5xazvnGYW2A2Axr3gcbd3X2Pn1xd+Ivic7avsQf/3Tfu/tFC8AXo3KH7jB8xs/bi1YW/Ft4+/O3jr8ahmzDAHKLhLTD3OPOlqwsXHjWnw50PMeDMzG4L0C3/werCXwHPXtc5MIOF6ScwGw6rEYaldVjb5HpAXVd+6t8u/Ivx0SymqlFhatzep8ZhfnO7x0uL3VljCnvp6sJfDMf3enx36NzdfSFfdhqe+rcL/yo8B9JEdDjo3H0ACBO4T40TpsZj/A1A+rCiTvhhZdtaoq8RpvJWt1SRmLKJ8pqiTvhxZa9risMlX0vvTvlzMSb326yiTvghpfABoqVV22y3pB2WzQS74omKOuGHtZ3rHi7Z17ZtdqlCVF4n/IRi5ro/vuW4Sge5nEM0DjRxm5XXCT+hHHWpGZHKJ13qvqZtNobZgg/dQnW4U9QJP6QcZiVBiAWS3IcYiv9te628Tvg5nNrcIFfpNv/bdt3tgs51wk9pK4PsttRSJdmqxECu5qleJ/yUtn01/l0KJASvbS5twjEI5XXCTynZHHXPNWWzUU19zHs8BD71bxf+xXisnMxtGhRObrZAmFaD7tNydK4Wh4yvXF34i+H7c13JTSENr4epqfbVpE45rPBTyh7W+GNteAvHLa+NvbHyjqJO+CHlfHUfTTvXq8YCfMqFZHmd8OPactg0eJLz1Xx7WGmLlRwitmoVdcIP68Hcdt2HepZua5rpXCf8wmyijJbkVsVWLyn+N+1m3hV1wo/jZj3479unET7equSC4B5v1Mk1lCXeqH3l6sJfDY+VN2duFwsfb24APv4Cg9V8tGZxZvCx/5tvSoz3LV6wuvDXxOueaxw3qUab0q6bx9hzl0IzJ8LP4fV8SQyuksOmYQCvlbIJneuEX4Sb3XJZZGA1HwB7/2hJT6HIj6KouxTf5ssLfyZ8N8FOro2UgabUDPPdCB555lheJ/yYfK/8Wr4VLCkf7krlTuc64Se0xRoxX+i8NrfNBB8eDyCvE34WD7nTlZ7LObe4x8rdaoQJ7F6Vj1c9IVb4CeVJubmH8Acs+Nr6eEtnuFyqaxZj/uk2GhD+pLreV3954U+KPz6rk9HAoF0sDJ/mdEsbn2k33j4Nur+tj31z0erChVcqfdjU/VqNUGoo71Oqq3zTLy/8u+PVfF0anpvY5RBVXlsPCCibEH5Cjzlsibp6qikP3qWJqEn1OuFnZPrvdcKFCxcuXLhw4f8L/B8Yj2yBnwHnKwAAAABJRU5ErkJggg==" alt="QR code — scan to open the action ladder: call, email, and escalate" width="980" height="980">
+  <p style="margin-top:12px"><strong>One scan, one call.</strong> The first step takes fifteen seconds and needs no name or address: call the special prosecutor&rsquo;s office and ask whether the case has been presented to a grand jury.</p>
+  <p class="qr-actions"><a class="btn btn-dark" href="act.html">Open the action ladder &rarr;</a></p>
+</section>
+
+<!-- TIER 0 on the hub -->
+<section class="card" aria-labelledby="t0-h">
+  <h2 id="t0-h"><span class="stepnum" aria-hidden="true">0</span>Call now — 15 seconds</h2>
+  <p><strong>Attorney General&rsquo;s office — special prosecutor.</strong> On October 1, 2026, Governor Hochul removed the Tompkins County DA from this case and appointed Attorney General Letitia James as special prosecutor, with authority to present the matter to a grand jury. The AG&rsquo;s published public line is below.</p>
+  <p style="font-size:1.3rem;font-weight:800;margin:6px 0"><a href="tel:+18007717755">1-800-771-7755</a> <span class="small">AG general helpline · Mon–Fri</span></p>
+  <p><em>&ldquo;Hello, I&rsquo;m a New York resident. I&rsquo;m calling about the special prosecutor&rsquo;s investigation into the alleged October 2024 assault at Cornell&rsquo;s Chi Phi house. Has the matter been presented to a grand jury, and what is the office&rsquo;s timeline? Thank you.&rdquo;</em></p>
+  <p class="small">No name or address is needed to call. If the line is busy, try the Tompkins County DA&rsquo;s office at <a href="tel:+16072745461">(607) 274-5461</a> and ask whether the 2024 evidence was preserved and transferred in full to the special prosecutor. <a href="act.html">Full ladder &rarr;</a></p>
+</section>
+
+<!-- WHAT HAPPENED -->
+<section class="card" aria-labelledby="what-h">
+  <h2 id="what-h">What happened — verified facts only</h2>
+  <ul class="timeline">
+    <li><strong>Oct 19–20, 2024:</strong> A 20-year-old Cornell student, identified in court papers only as Jane Doe, alleges she was sexually assaulted over several hours at the Chi Phi fraternity house in Ithaca after being given alcohol and pressured into taking ketamine. The complaint names seven Chi Phi members as defendants.</li>
+    <li><strong>Nov 8, 2024:</strong> Jane Doe reports the incident to Cornell Police. The Chi Phi Xi chapter is suspended; all seven students are temporarily suspended.</li>
+    <li><strong>2024:</strong> Tompkins County DA Matthew Van Houten declines criminal charges, saying the evidence available at the time did not support prosecution.</li>
+    <li><strong>May 2025:</strong> A Cornell Title IX panel finds Jane Doe was sexually assaulted by two of the seven. Matthew Ingalls and Johnathan Newell are expelled; Winston Lee and Gillio Lopes are suspended with probation and training. Diego Sarabia, already graduated, is barred from campus. The Chi Phi chapter is closed. Cornell launches a Presidential Task Force on Campus Sexual Assault.</li>
+    <li><strong>Mid-September 2026:</strong> Jane Doe files a civil lawsuit in New York County Supreme Court against the seven students, Cornell University, Chi Phi organizations, sorority organizations, and an Ithaca bar, seeking damages.</li>
+    <li><strong>Sept 28, 2026:</strong> DA Van Houten reopens the criminal investigation and says he will present the case to a grand jury.</li>
+    <li><strong>Sept 29, 2026:</strong> Reporting that Diego Sarabia is no longer employed at Wells Fargo in Charlotte (employed since 2022); DataAnnotation clarifies Matthew Ingalls was a contractor blocked from its platform in May 2024 — before the alleged assault — and was not its employee.</li>
+    <li><strong>Oct 1–2, 2026:</strong> Governor Kathy Hochul removes Van Houten from the case and appoints Attorney General Letitia James as special prosecutor, with criminal authority including presenting to a grand jury. Cornell agrees to an independent review led by former Deputy Attorney General Sally Yates.</li>
+  </ul>
+  <p class="small"><strong>The firewall:</strong> everything above is an allegation in a civil complaint or a reported institutional action — not a finding of criminal guilt. No defendant has been criminally charged or convicted. Several defendants deny the allegations. This page names the seven only because they are named defendants in a public civil lawsuit. The survivor is identified only as Jane Doe, as in the court papers; this campaign does not publish her identity or anything that could identify her.</p>
+</section>
+
+<!-- FIVE DOORS -->
+<section class="card" aria-labelledby="doors-h">
+  <h2 id="doors-h">Five doors to justice</h2>
+  <p>&ldquo;Face justice&rdquo; means specific outcomes from specific institutions. Every action on this site maps to one of these doors.</p>
+  <div class="doors">
+    <a class="door" href="act.html"><b>1 · Criminal — the special prosecutor</b><p>Has the matter been presented to a grand jury? Is evidence being preserved? What is the timeline?</p></a>
+    <a class="door" href="support.html"><b>2 · Civil — support the case</b><p>Fund and support Jane Doe&rsquo;s litigation through her counsel&rsquo;s published guidance. Never contact parties or witnesses.</p></a>
+    <a class="door" href="act.html"><b>3 · Institutional — Cornell</b><p>Publish the investigation status. Disclose interim safety measures. Confirm no accused person holds a position of trust over students.</p></a>
+    <a class="door" href="employers.html"><b>4 · Employment — the companies</b><p>Publish your workplace conduct policy. State whether anyone accused of sexual violence holds a position of trust.</p></a>
+    <a class="door" href="reform.html"><b>5 · Structural — change the law</b><p>Statute-of-limitations reform, Title IX enforcement funding, campus-safety transparency. Two live bills in Albany.</p></a>
+  </div>
+  <p style="margin-top:14px"><a href="dashboard.html"><strong>Justice Dashboard &rarr;</strong></a> — the public scoreboard: which institutions have answered, and how many days each question has been outstanding.</p>
+</section>
+
+<!-- WHAT WE DO NOT DO -->
+<section class="honest" aria-label="What this campaign does not do">
+  <strong>What this campaign does not do — and will not</strong>
+  <ul>
+    <li><strong>No tracking of people.</strong> No &ldquo;sightings,&rdquo; no live locations, no home addresses, no maps of where any named individual is. They are defendants in a civil suit who deny the allegations and have not been convicted. A scan-to-report-where-he-is feature would turn civic pressure into mob mobilization, hand the defense a harassment narrative, and put the survivor — who has already been doxed and swatted — at further risk.</li>
+    <li><strong>No contact with parties or witnesses.</strong> Do not contact the defendants, the plaintiff, witnesses, or counsel with information. Route any evidence to counsel or law enforcement only. Witness contact is the fastest way to damage the case and create liability.</li>
+    <li><strong>No harassment of public officials or companies.</strong> The asks are specific, procedural questions to public offices and published company contacts — not threats, not personal abuse, not brigading private people.</li>
+    <li><strong>No invented facts.</strong> Every employment claim on this site carries its verification status. Where a claim is reported on social media only, it says so. Where a company has corrected the record — as DataAnnotation did — the correction is printed, not buried.</li>
+  </ul>
+</section>
+
+<!-- SOURCES -->
+<section class="card" aria-labelledby="src-h">
+  <h2 id="src-h">Sources — checked Dec 4, 2026</h2>
+  <ul class="timeline">
+    <li><a href="https://www.cornellsun.com/article/2026/09/tompkins-county-da-reopens-criminal-investigation-into-alleged-chi-phi-gang-rape" target="_blank" rel="noopener">Cornell Daily Sun — DA reopens criminal investigation</a> (Sept 2026)</li>
+    <li><a href="https://ag.ny.gov/press-release/2026/attorney-general-james-releases-statement-appointment-special-prosecutor" target="_blank" rel="noopener">NY Attorney General — statement on appointment as special prosecutor</a> (Oct 1, 2026)</li>
+    <li><a href="https://www.wamc.org/2026-10-01/hochul-names-ny-ag-james-as-special-prosecutor-on-alleged-rape-case-at-cornell-university" target="_blank" rel="noopener">WAMC — Hochul names AG James as special prosecutor</a> (Oct 1, 2026)</li>
+    <li><a href="https://www.tompkinscountyny.gov/All-Departments/District-Attorney" target="_blank" rel="noopener">Tompkins County — District Attorney&rsquo;s office</a> (phone (607) 274-5461)</li>
+    <li><a href="https://officeofcivilrights.cornell.edu/" target="_blank" rel="noopener">Cornell Office of Civil Rights</a> — Title IX: titleix@cornell.edu, (607) 255-2242</li>
+    <li><a href="https://nypost.com/2026/09/29/us-news/wells-fargo-fires-cornell-7-frat-bro-diego-sarabia-accused-of-raping-drugging-former-student-after-probe-is-reopened/" target="_blank" rel="noopener">New York Post — Wells Fargo employment report</a> (Sept 29, 2026)</li>
+    <li><a href="https://www.kokthum.com/international/matthew-ingalls-fired-from-dataannotation-cornell-7-row-causes-company-to-issue-clarification-on-chi-phi-member-hindustan-times" target="_blank" rel="noopener">Hindustan Times — DataAnnotation clarification on Ingalls</a> (Sept 29, 2026)</li>
+    <li><a href="https://cornellseven.com/new-york-law.html" target="_blank" rel="noopener">Cornell Seven — What New York Law Actually Says</a> (S10632 / A101 status, Oct 7, 2026)</li>
+    <li><a href="https://ag.ny.gov/contact-attorney-general-letitia-james" target="_blank" rel="noopener">NY Attorney General — contact</a> (general helpline 1-800-771-7755; Civil Rights Bureau (212) 416-8250)</li>
+    <li><a href="https://www.rheingoldlaw.com/category/sexual-abuse-lawsuit/" target="_blank" rel="noopener">Rheingold Giuffra Ruffo Plotkin &amp; Hellman LLP — Jane Doe v. Cornell updates</a> (plaintiff&rsquo;s counsel)</li>
+  </ul>
+  <p class="small">Facts on this site were checked against the sources above on Dec 4, 2026. If a fact changes, the page changes with it — corrections are logged on the <a href="dashboard.html">Dashboard</a>. This is an independent citizen campaign. It is not affiliated with Cornell University, the Attorney General, any defendant, any employer named here, or any organization.</p>
+</section>
+
+<section class="honest" aria-label="What this page does and does not do">
+  <strong>What this page does — and does not do</strong>
+  <ul>
+    <li>It gives you the words and the numbers. It does <strong>not</strong> send, call, or email anything for you — a web page cannot. You always press Send or dial yourself.</li>
+    <li>It saves nothing. No accounts, no cookies, no analytics. Nothing you type leaves your phone except when you send a message yourself.</li>
+    <li>It is bilingual-ready: the action pages are written in plain English first; Spanish versions follow the same text. If you need help in Spanish, call RAINN&rsquo;s hotline (1-800-656-4673) — support is available en espa&ntilde;ol.</li>
+  </ul>
+</section>
+
+<footer>
+  <div class="rule thin" aria-hidden="true"></div>
+  <p style="text-align:center;font-size:12px;color:#6d6055;margin:16px 0 8px">Cornell 7 &middot; build v1 &middot; Dec 4, 2026</p>
+  <p style="text-align:center;font-size:12px;color:#6d6055;margin:0">Facts checked Dec 4, 2026 — see Sources above. If you are a survivor and need help now: RAINN 1-800-656-4673.</p>
+</footer>
+</div>
+</body>
+</html>
